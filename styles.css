@@ -944,6 +944,154 @@ img {
   width: 100%;
 }
 
+/* ---------------- Interactive Income & Rhythm Simulator ---------------- */
+.section-calc {
+  padding-top: 12px;
+}
+
+.calc-shell {
+  background: var(--blue-soft);
+  border: 1px solid var(--blue-pale);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.calc-left h2 {
+  margin: 0 0 10px;
+  font-size: clamp(1.45rem, 2.6vw, 1.95rem);
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+
+.calc-desc {
+  margin: 0 0 20px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.calc-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.preset-btn {
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--blue-pale);
+  background: #ffffff;
+  color: var(--navy);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.preset-btn:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.preset-btn.active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(30, 91, 184, 0.25);
+}
+
+.slider-group {
+  margin-bottom: 18px;
+}
+
+.slider-group:last-child {
+  margin-bottom: 0;
+}
+
+.slider-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.slider-label-row label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.slider-label-row strong {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--blue);
+  background: #ffffff;
+  border: 1px solid var(--blue-pale);
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-variant-numeric: lining-nums;
+}
+
+.slider-group input[type="range"] {
+  width: 100%;
+  accent-color: var(--blue);
+  height: 6px;
+  cursor: pointer;
+}
+
+.calc-output-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--blue);
+  border-radius: var(--radius-md);
+  padding: 26px;
+  box-shadow: var(--shadow-lg);
+}
+
+.calc-output-kicker {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.calc-amount {
+  font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  font-variant-numeric: lining-nums;
+  margin-bottom: 12px;
+}
+
+.calc-effort-badge {
+  display: inline-block;
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: var(--radius);
+  background: var(--blue-soft);
+  color: var(--navy);
+  margin-bottom: 16px;
+}
+
+.calc-disclaimer {
+  margin: 0 0 20px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
 /* ---------------- Radical Honesty ---------------- */
 .honest-grid {
   display: grid;
@@ -1396,6 +1544,39 @@ img {
   text-decoration: underline;
 }
 
+/* ---------------- Desktop Floating Quick WhatsApp Pill ---------------- */
+.floating-wa {
+  display: none;
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 42;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 800;
+  box-shadow: 0 12px 28px rgba(30, 91, 184, 0.38);
+  transition: transform 0.2s var(--ease-out), background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.floating-wa:hover {
+  transform: translateY(-2px);
+  background: var(--dark);
+  box-shadow: 0 16px 34px rgba(15, 27, 45, 0.32);
+}
+
+.wa-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.25);
+}
+
 /* ---------------- Mobile Sticky Bottom CTA ---------------- */
 .mobile-sticky-bar {
   position: fixed;
@@ -1403,11 +1584,21 @@ img {
   right: 0;
   bottom: 0;
   z-index: 40;
-  padding: 12px 16px;
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 8px;
+  padding: 10px 14px;
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(10px);
   border-top: 1px solid var(--line);
   box-shadow: 0 -8px 24px rgba(15, 27, 45, 0.1);
+}
+
+.mobile-cta-main,
+.mobile-cta-wa {
+  min-height: 44px;
+  padding: 10px 12px;
+  font-size: 0.86rem;
 }
 
 /* ---------------- Scroll Reveal Animation System ---------------- */
@@ -1484,11 +1675,21 @@ img {
   .mobile-sticky-bar {
     display: none;
   }
+
+  .floating-wa {
+    display: inline-flex;
+  }
 }
 
 @media (min-width: 960px) {
   .nav-links {
     display: flex;
+  }
+
+  .calc-shell {
+    grid-template-columns: 1.15fr 0.85fr;
+    padding: 36px;
+    gap: 36px;
   }
 
   .system-grid {

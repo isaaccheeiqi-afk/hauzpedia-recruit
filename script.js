@@ -10,6 +10,7 @@
       page_title: "Hauzpedia Recruit | 一杯咖啡，让你了解从零开始（KL 房产兼职 & 全职）",
       nav_system: "轮椅式 System",
       nav_tracks: "岗位模式",
+      nav_calc: "收入参考",
       nav_honest: "真实情况",
       nav_faq: "常见问题",
       nav_cta: "预约面谈",
@@ -88,6 +89,24 @@
       ft_l4: "<strong>无上限职业天花板</strong>：高比例佣金 + 透明团队晋升路径，付出直接变成实力和收入。",
       ft_btn: "预约了解 Full-Time 模式 →",
 
+      calc_label: "不画大饼 · 算一笔透明账",
+      calc_title: "按 System 跑起来，一个月大概是什么节奏？",
+      calc_desc:
+        "拖动下面滑块，看看 KL 租房单与新项目单组合下的<strong>真实行业参考区间</strong>。我们不承诺“躺赚”，但你付出多少执行力，数字一算就清楚。",
+      calc_pre_pt: "大学生兼职节奏",
+      calc_pre_ft: "应届生全职节奏",
+      calc_pre_pro: "高执行力冲刺",
+      calc_rental_l: "每月租房成交（KL 公寓/房间）",
+      calc_proj_l: "每月新项目 / 二手房成交",
+      calc_out_kicker: "预估月度佣金参考区间",
+      calc_effort_zero: "先从每周熟悉 System 起步（预约咖啡看路线图）",
+      calc_effort_pt: "参考投入：约 1–2 小时/天（不冲突大学课表）",
+      calc_effort_ft: "参考投入：全职稳定节奏 + 周末 Showroom 带看",
+      calc_effort_pro: "参考投入：高执行力全职冲刺 + Leader 陪跑大单",
+      calc_disclaimer:
+        "* 以上为 KL 房产市场常见佣金模型参考，实际按楼盘佣金比例与个人成交结算，非固定底薪。约 20 分钟线下 Coffee Chat 现场看真实佣金明细表。",
+      calc_cta: "约杯咖啡 · 现场看真实佣金明细 →",
+
       honest_label: "先说丑话，节约彼此时间",
       honest_title: "我们认真挑伙伴，不随便拉人头",
       honest_sub: "房产行业回报高，但绝对不是“躺着赚钱”。见面之前，先对照看看这行最真实的一面。",
@@ -163,13 +182,16 @@
 
       footer_note: "recruit.hauzpedia.my · 吉隆坡大学生兼职 & 应届生全职招募",
       footer_main: "访问 hauzpedia.my 主站 ↗",
-      mobile_cta: "预约 20 分钟 KL 线下 Coffee Chat"
+      float_wa: "WhatsApp 直接问问题",
+      mobile_cta: "约 20 分钟咖啡面谈",
+      mobile_wa: "WhatsApp 直聊"
     },
 
     en: {
       page_title: "Hauzpedia Recruit | One Coffee. See How to Start From Zero in KL",
       nav_system: "Our System",
       nav_tracks: "Tracks",
+      nav_calc: "Income Guide",
       nav_honest: "Reality Check",
       nav_faq: "FAQ",
       nav_cta: "Book Coffee Chat",
@@ -248,6 +270,24 @@
       ft_l4: "<strong>Uncapped career growth</strong>: high commission tiers + clear path to building your own team.",
       ft_btn: "Book Chat for Full-Time →",
 
+      calc_label: "Transparent Math · Zero Hype",
+      calc_title: "What Does a Realistic Monthly Rhythm Look Like?",
+      calc_desc:
+        "Slide below to explore typical KL rental & new-project commission ranges once you run the <strong>System</strong> consistently. No overnight promises — just transparent math.",
+      calc_pre_pt: "Uni Part-Time Pace",
+      calc_pre_ft: "Fresh Grad Full-Time",
+      calc_pre_pro: "High-Execution Sprint",
+      calc_rental_l: "Monthly Rental Closings (KL Condo / Room)",
+      calc_proj_l: "Monthly New Project / Subsale Closings",
+      calc_out_kicker: "Estimated Monthly Commission Reference",
+      calc_effort_zero: "Start by learning the System — grab a coffee to see the roadmap",
+      calc_effort_pt: "Typical pace: ~1–2 hrs/day around uni lectures",
+      calc_effort_ft: "Typical pace: Consistent Full-Time + weekend showrooms",
+      calc_effort_pro: "Typical pace: Full-Time sprint + senior co-closing",
+      calc_disclaimer:
+        "* Indicative KL real estate commission range for illustration only (commission-based, not fixed salary). We walk through exact project tiers live during the 20-min Coffee Chat.",
+      calc_cta: "Grab a Coffee · See Exact Commission Tiers →",
+
       honest_label: "Radical Honesty First",
       honest_title: "We'd rather filter early than waste your time",
       honest_sub: "Real estate has high upside, but it is NOT easy money. Here's who thrives — and who shouldn't apply.",
@@ -323,11 +363,24 @@
 
       footer_note: "recruit.hauzpedia.my · KL Property Recruitment for Uni Students & Fresh Grads",
       footer_main: "Visit hauzpedia.my ↗",
-      mobile_cta: "Book 20-Min KL Coffee Chat"
+      float_wa: "Quick WhatsApp Question",
+      mobile_cta: "Book 20-Min Coffee Chat",
+      mobile_wa: "WhatsApp Us"
     }
   };
 
-  let currentLang = cfg.defaultLang === "en" ? "en" : "zh";
+  // URL parameter support: ?lang=en|zh, ?track=parttime|fulltime|finalyear, ?src=xhs|fb|tiktok
+  const urlParams = new URLSearchParams(window.location.search);
+  const paramLang = (urlParams.get("lang") || "").toLowerCase();
+  const paramTrack = (urlParams.get("track") || "").toLowerCase();
+  const trafficSource = (urlParams.get("src") || urlParams.get("utm_source") || "").trim();
+
+  let currentLang =
+    paramLang === "en" || paramLang === "zh"
+      ? paramLang
+      : cfg.defaultLang === "en"
+        ? "en"
+        : "zh";
 
   const scrollProgress = document.getElementById("scrollProgress");
   const navbar = document.getElementById("navbar");
@@ -346,6 +399,92 @@
   const calendarLink = document.getElementById("calendarLink");
   const socialLinksEl = document.getElementById("socialLinks");
   const mainSiteLink = document.getElementById("mainSiteLink");
+  const floatingWaBtn = document.getElementById("floatingWaBtn");
+  const mobileWaDirect = document.getElementById("mobileWaDirect");
+  const rentalRange = document.getElementById("rentalRange");
+  const projectRange = document.getElementById("projectRange");
+  const rentalCountVal = document.getElementById("rentalCountVal");
+  const projectCountVal = document.getElementById("projectCountVal");
+  const calcAmountDisplay = document.getElementById("calcAmountDisplay");
+  const calcEffortDisplay = document.getElementById("calcEffortDisplay");
+  const presetBtns = document.querySelectorAll(".preset-btn");
+
+  const cleanPhoneGlobal = String(cfg.whatsappNumber || "").replace(/[^0-9]/g, "");
+
+  function updateDirectWhatsAppLinks(lang) {
+    const recruiter = cfg.recruiterName || "Hauzpedia Team";
+    const srcTag = trafficSource ? ` [${trafficSource}]` : "";
+    const quickText =
+      lang === "zh"
+        ? `Hi ${recruiter}，我在 recruit.hauzpedia.my${srcTag} 看到 KL 房产招募，有几个问题想简单了解下，也想约时间喝杯咖啡聊聊！`
+        : `Hi ${recruiter}, I found recruit.hauzpedia.my${srcTag} and have a quick question about the KL Property role / 20-min Coffee Chat!`;
+    const href = `https://wa.me/${cleanPhoneGlobal}?text=${encodeURIComponent(quickText)}`;
+    if (floatingWaBtn) floatingWaBtn.href = href;
+    if (mobileWaDirect) mobileWaDirect.href = href;
+  }
+
+  // ---------------- Interactive Income & Rhythm Simulator ----------------
+  function formatRM(num) {
+    return num.toLocaleString("en-MY");
+  }
+
+  function updateCalculator() {
+    if (!rentalRange || !projectRange) return;
+    const rentals = Number(rentalRange.value);
+    const projects = Number(projectRange.value);
+    const unitLabel = currentLang === "zh" ? " 单" : rentals === 1 ? " deal" : " deals";
+    const projUnitLabel = currentLang === "zh" ? " 单" : projects === 1 ? " deal" : " deals";
+
+    rentalCountVal.textContent = `${rentals}${unitLabel}`;
+    projectCountVal.textContent = `${projects}${projUnitLabel}`;
+
+    // Realistic KL market commission reference (Rental: RM1,000–1,800/deal, Project/Subsale: RM4,500–8,500/deal)
+    const minEst = rentals * 1000 + projects * 4500;
+    const maxEst = rentals * 1800 + projects * 8500;
+
+    if (minEst === 0 && maxEst === 0) {
+      calcAmountDisplay.textContent = currentLang === "zh" ? "从第 1 单起步" : "Start Your 1st Deal";
+    } else {
+      calcAmountDisplay.textContent = `RM ${formatRM(minEst)} – ${formatRM(maxEst)}`;
+    }
+
+    const dict = I18N[currentLang];
+    let effortKey = "calc_effort_pt";
+    if (rentals === 0 && projects === 0) {
+      effortKey = "calc_effort_zero";
+    } else if (projects >= 2 || (projects >= 1 && rentals >= 3)) {
+      effortKey = "calc_effort_pro";
+    } else if (projects >= 1 || rentals >= 4) {
+      effortKey = "calc_effort_ft";
+    }
+    calcEffortDisplay.textContent = dict[effortKey];
+  }
+
+  const PRESETS = {
+    student: { rentals: 2, projects: 0 },
+    freshgrad: { rentals: 2, projects: 1 },
+    hustle: { rentals: 3, projects: 2 }
+  };
+
+  presetBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const key = btn.getAttribute("data-preset");
+      const preset = PRESETS[key];
+      if (!preset) return;
+      rentalRange.value = String(preset.rentals);
+      projectRange.value = String(preset.projects);
+      presetBtns.forEach((b) => b.classList.toggle("active", b === btn));
+      updateCalculator();
+    });
+  });
+
+  [rentalRange, projectRange].forEach((slider) => {
+    if (!slider) return;
+    slider.addEventListener("input", () => {
+      presetBtns.forEach((b) => b.classList.remove("active"));
+      updateCalculator();
+    });
+  });
 
   if (cfg.mainSiteUrl && mainSiteLink) {
     mainSiteLink.href = cfg.mainSiteUrl;
@@ -480,6 +619,8 @@
     }
 
     populateAreas(lang);
+    updateDirectWhatsAppLinks(lang);
+    updateCalculator();
     langToggleBtn.textContent = lang === "zh" ? "Switch to EN" : "切换中文";
     copyFeedback.textContent = "";
     formError.hidden = true;
@@ -564,6 +705,7 @@
         `• 同行：${compText}`
       ];
       if (note) lines.push(`• 想了解：${note}`);
+      if (trafficSource) lines.push(`• 来源：${trafficSource}`);
       lines.push("请问这周哪一天方便安排？");
       return lines.join("\n");
     }
@@ -578,6 +720,7 @@
       `• Coming: ${compText}`
     ];
     if (note) lines.push(`• Question: ${note}`);
+    if (trafficSource) lines.push(`• Source: ${trafficSource}`);
     lines.push("Let me know which slot works this week!");
     return lines.join("\n");
   }
@@ -620,6 +763,10 @@
       copyFeedback.textContent = I18N[currentLang].f_copied;
     }
   });
+
+  if (["parttime", "fulltime", "finalyear"].includes(paramTrack)) {
+    setStatus(paramTrack);
+  }
 
   applyLanguage(currentLang);
 })();
