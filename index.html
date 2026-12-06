@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hauzpedia Recruit | 一杯咖啡，让你了解从零开始（KL 房产兼职 & 全职）</title>
+  <link rel="canonical" href="https://recruit.hauzpedia.my/" />
+  <meta name="robots" content="index, follow" />
+  <meta
+    name="description"
+    content="Join Hauzpedia in Kuala Lumpur. Recruiting KL university students (Part-Time) & fresh graduates (Full-Time) for real estate advisory. Zero upfront fees, 1-on-1 mentorship. Book a 20-min KL Coffee Chat."
+  />
+  <meta property="og:title" content="Hauzpedia Recruit · 吉隆坡大学生兼职 & 应届生全职招募" />
+  <meta
+    property="og:description"
+    content="面向吉隆坡在读大学生（Part-Time）及应届毕业生（Full-Time）。不画大饼、系统带教、时间弹性。1 分钟预约 20 分钟 KL 线下 Coffee Chat。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://recruit.hauzpedia.my/" />
+  <meta property="og:image" content="https://recruit.hauzpedia.my/images/hero-kl-team.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Google Jobs SEO: Part-Time (KL University Students) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Part-Time Property Advisor (KL University Students Welcome)",
+    "description": "<p>Flexible part-time real estate sales and digital marketing opportunity with Hauzpedia in Kuala Lumpur for current university students (TAR UMT, UTAR Sungai Long, Taylor's, Sunway, APU, UCSI, UM, etc.). Not an academic internship. Zero prior experience required — full 1-on-1 mentorship, weekend/after-class flexibility, and commission-based earnings.</p>",
+    "datePosted": "2026-12-06",
+    "validThrough": "2027-06-30T23:59",
+    "employmentType": "PART_TIME",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Hauzpedia",
+      "sameAs": "https://hauzpedia.my"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kuala Lumpur",
+        "addressRegion": "Wilayah Persekutuan Kuala Lumpur",
+        "addressCountry": "MY"
+      }
+    }
+  }
+  </script>
+
+  <!-- Google Jobs SEO: Full-Time (KL Fresh Graduates) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "JobPosting",
+    "title": "Junior Property Consultant (Fresh Graduates - Kuala Lumpur)",
+    "description": "<p>Full-time career path with Hauzpedia for fresh graduates in Kuala Lumpur ready to build high-income sales, digital marketing, and negotiation skills in the KL property market. Structured onboarding, showroom shadowing, lead-generation systems, and transparent commission structure.</p>",
+    "datePosted": "2026-12-06",
+    "validThrough": "2027-06-30T23:59",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Hauzpedia",
+      "sameAs": "https://hauzpedia.my"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kuala Lumpur",
+        "addressRegion": "Wilayah Persekutuan Kuala Lumpur",
+        "addressCountry": "MY"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation (Hauzpedia Light Style) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Hauzpedia Recruit">
+        <span class="hp-wordmark">
+          <span class="hp-tile">hauz</span><span class="hp-tail">pedia</span>
+        </span>
+        <span class="brand-tag">RECRUIT · KL</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#system" data-i18n="nav_system">轮椅式 System</a>
+        <a href="#tracks" data-i18n="nav_tracks">岗位模式</a>
+        <a href="#honest" data-i18n="nav_honest">真实情况</a>
+        <a href="#faq" data-i18n="nav_faq">常见问题</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">
+          Switch to EN
+        </button>
+        <a href="#book" class="btn btn-pill nav-cta" data-i18n="nav_cta">
+          预约面谈
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Cinematic Photo Hero (Hauzpedia Dark Scrim + Cobalt Glow) -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="images/hero-kl-team.jpg"
+          alt="Hauzpedia Kuala Lumpur young property advisors inside a modern KL sales gallery"
+          class="hero-bg-img"
+        />
+        <div class="hero-scrim"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow hero-anim" style="--hero-delay: 0.05s">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_badge">吉隆坡 KL 招募 · 兼职 Part-Time & 全职 Full-Time（非实习）</span>
+          </div>
+
+          <h1 class="hero-anim" style="--hero-delay: 0.14s" data-i18n="hero_title">
+            一杯咖啡，<br />
+            让你了解<span class="hl-swash">从零开始</span>。
+          </h1>
+
+          <p class="hero-sub hero-anim" style="--hero-delay: 0.24s" data-i18n="hero_sub">
+            面向吉隆坡<strong>在读大学生（兼职）</strong>与<strong>应届毕业生（全职）</strong>。不用靠嘴皮子硬卖——我们有成熟完整的 <strong>Sales System，「轮椅式」带你做 Sales</strong>。约 20 分钟线下喝杯咖啡，当面把整套系统拆给你看。
+          </p>
+
+          <div class="hero-cta-row hero-anim" style="--hero-delay: 0.34s">
+            <a href="#book" class="btn btn-primary btn-lg hero-btn" data-i18n="hero_cta_primary">
+              约一杯咖啡 · 看整套 System →
+            </a>
+            <a href="#system" class="btn btn-glass btn-lg" data-i18n="hero_cta_secondary">
+              什么是「轮椅式」做 Sales？
+            </a>
+          </div>
+
+          <div class="trust-pills hero-anim" style="--hero-delay: 0.44s">
+            <span class="pill" data-i18n="pill_1">✓ 现成 System 轮椅式做 Sales</span>
+            <span class="pill" data-i18n="pill_2">✓ 不冲突大学课表</span>
+            <span class="pill" data-i18n="pill_3">✓ RM0 隐藏入门费</span>
+            <span class="pill" data-i18n="pill_4">✓ 欢迎带 1 位同学同行</span>
+          </div>
+        </div>
+
+        <!-- Hero Right: Floating Glass Preview Card -->
+        <aside class="hero-card hero-anim" style="--hero-delay: 0.28s" aria-label="Interview overview">
+          <div class="hero-card-header">
+            <span class="card-kicker" data-i18n="card_kicker">KL 线下见面说明</span>
+            <span class="status-badge" data-i18n="card_status">本周开放预约</span>
+          </div>
+
+          <h2 class="hero-card-title" data-i18n="card_title">20 分钟 KL 线下 Coffee Chat</h2>
+          <p class="hero-card-desc" data-i18n="card_desc">
+            不是高压审问式面试——像同行学长姐喝杯咖啡，直接把真实收入算法和起步路径摊开给你看。
+          </p>
+
+          <ul class="card-checklist">
+            <li>
+              <span class="check-icon">01</span>
+              <div>
+                <strong data-i18n="card_item1_t">现场拆解「轮椅式」Sales System</strong>
+                <span data-i18n="card_item1_d">直接看获客流程、话术 SOP、佣金算法与新人前 30 天怎么照着跑。</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">02</span>
+              <div>
+                <strong data-i18n="card_item2_t">公开地点，安全无压力</strong>
+                <span data-i18n="card_item2_d">可约正规 KL 办公室，或你大学附近的星巴克/咖啡厅。</span>
+              </div>
+            </li>
+            <li>
+              <span class="check-icon">03</span>
+              <div>
+                <strong data-i18n="card_item3_t">当场不逼单、不催签约</strong>
+                <span data-i18n="card_item3_d">聊完回去慢慢考虑，觉得不适合也当交个行业朋友。</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="campus-bar">
+            <span class="campus-label" data-i18n="campus_label">常见见面大学圈：</span>
+            <div class="campus-tags">
+              <span>TAR UMT</span>
+              <span>UTAR Sg Long</span>
+              <span>Sunway</span>
+              <span>Taylor's</span>
+              <span>APU</span>
+              <span>UCSI</span>
+              <span>UM</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Hauzpedia Signature Dark Key-Numbers Confidence Bar -->
+    <section class="stats-bar" aria-label="Key highlights">
+      <div class="container stats-grid">
+        <div class="stat-item reveal" style="--delay: 0s">
+          <div class="stat-num">System</div>
+          <div class="stat-label" data-i18n="stat_1">现成 SOP 轮椅式做 Sales</div>
+        </div>
+        <div class="stat-item reveal" style="--delay: 0.08s">
+          <div class="stat-num" data-count-prefix="RM " data-count-to="0" data-count-suffix="">RM 0</div>
+          <div class="stat-label" data-i18n="stat_2">隐藏入门费 / 强制课程费</div>
+        </div>
+        <div class="stat-item reveal" style="--delay: 0.16s">
+          <div class="stat-num" data-count-to="20" data-count-suffix=" min">20 min</div>
+          <div class="stat-label" data-i18n="stat_3">一杯咖啡了解从零开始</div>
+        </div>
+        <div class="stat-item reveal" style="--delay: 0.24s">
+          <div class="stat-num">1-on-1</div>
+          <div class="stat-label" data-i18n="stat_4">资深 Leader 全程陪跑成交</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core USP Section: Wheelchair-Mode Sales System -->
+    <section id="system" class="section section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="sys_label">核心优势 · SYSTEM 带着你跑</span>
+          <h2 data-i18n="sys_title">为什么说我们是「轮椅式」做 Sales？</h2>
+          <p data-i18n="sys_sub">
+            传统做房产最难的是“不知道客户在哪、不知道怎么开口、没人带”。我们直接把最难的环节全部做成现成 <strong>System</strong>——零经验新人不用自己瞎撞墙，按步骤执行就能出结果。
+          </p>
+        </div>
+
+        <div class="system-grid">
+          <article class="system-card reveal" style="--delay: 0.04s">
+            <div class="system-head">
+              <span class="system-step">STEP 01</span>
+              <span class="system-pill" data-i18n="sys1_tag">不用街头硬拉</span>
+            </div>
+            <h3 data-i18n="sys1_t">现成获客 System</h3>
+            <p data-i18n="sys1_d">
+              提供验证过的小红书 / FB / 线上内容获客模板与精准流量打法，让真正有买房租房需求的客户主动来找你，社恐也能轻松起步。
+            </p>
+          </article>
+
+          <article class="system-card reveal" style="--delay: 0.1s">
+            <div class="system-head">
+              <span class="system-step">STEP 02</span>
+              <span class="system-pill" data-i18n="sys2_tag">不用临场硬编</span>
+            </div>
+            <h3 data-i18n="sys2_t">话术 &amp; 资料库 SOP</h3>
+            <p data-i18n="sys2_d">
+              KL 热门楼盘对比、贷款计算、客户高频问题全部整理成标准话术库。你不需要死记硬背，照着 System 回复就能展现专业度。
+            </p>
+          </article>
+
+          <article class="system-card reveal" style="--delay: 0.16s">
+            <div class="system-head">
+              <span class="system-step">STEP 03</span>
+              <span class="system-pill" data-i18n="sys3_tag">不漏单不混乱</span>
+            </div>
+            <h3 data-i18n="sys3_t">标准化跟进流程</h3>
+            <p data-i18n="sys3_d">
+              客户问完之后第几天跟进、发什么资料、怎么约进 Showroom，全都有清晰节点提示。把时间花在刀刃上，读书兼职也能轻松兼顾。
+            </p>
+          </article>
+
+          <article class="system-card reveal" style="--delay: 0.22s">
+            <div class="system-head">
+              <span class="system-step">STEP 04</span>
+              <span class="system-pill" data-i18n="sys4_tag">新人不单打独斗</span>
+            </div>
+            <h3 data-i18n="sys4_t">Leader 陪跑 Close 单</h3>
+            <p data-i18n="sys4_d">
+              前几场客户面谈与 Showroom 讲解由资深 Leader 直接在旁边陪跑协助成交——你先负责把系统跑起来，实战中边赚佣金边学会。
+            </p>
+          </article>
+        </div>
+
+        <div class="system-banner reveal" style="--delay: 0.15s">
+          <div class="system-banner-copy">
+            <strong data-i18n="sys_cta_t">听文字不如亲眼看一次怎么运作</strong>
+            <span data-i18n="sys_cta_d">约 20 分钟 KL 线下 Coffee Chat，我们直接把这套 System 的真实流程和新人上手案例摊开给你看。</span>
+          </div>
+          <a href="#book" class="btn btn-primary" data-i18n="sys_cta_btn">
+            约杯咖啡看 System →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tracks Section: Photo-Backed Part-Time vs Full-Time -->
+    <section id="tracks" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="tracks_label">两种合作模式 · 明确非 Internship</span>
+          <h2 data-i18n="tracks_title">无论你在读还是刚毕业，都有清晰成长节奏</h2>
+          <p data-i18n="tracks_sub">
+            我们不招打杂盖章的免费实习生，而是直接带你上场做真实的 KL 房产咨询、社媒获客与 Showroom 成交。
+          </p>
+        </div>
+
+        <div class="tracks-grid">
+          <!-- Part-Time Track Card -->
+          <article class="track-card reveal" style="--delay: 0.05s">
+            <div class="track-photo-wrap">
+              <img
+                src="images/parttime-student.jpg"
+                alt="KL university students working flexibly at a sunny café on real estate listings"
+                loading="lazy"
+                class="track-photo"
+              />
+              <span class="photo-badge badge-light" data-i18n="pt_tag">在读大学生首选</span>
+              <span class="photo-type">PART-TIME</span>
+            </div>
+
+            <div class="track-body">
+              <h3 data-i18n="pt_title">在校生兼职 · Property Advisor</h3>
+              <p class="track-desc" data-i18n="pt_desc">
+                适合想在课余时间赚额外收入、提前积累销售与社交实战经验的 KL 大学生。
+              </p>
+              <ul class="track-list">
+                <li data-i18n="pt_l1"><strong>完全围绕课表</strong>：平日空堂做线上获客，周末带看或跟单，考试周可暂停。</li>
+                <li data-i18n="pt_l2"><strong>现代数字获客</strong>：教你用小红书 / FB / 内容吸引精准买家，不用大太阳下派传单。</li>
+                <li data-i18n="pt_l3"><strong>高成长回报</strong>：业绩制提成，提前建立商业谈判能力与人脉，毕业无缝衔接。</li>
+                <li data-i18n="pt_l4"><strong>没车也能起步</strong>：前期带看可跟 Senior 拼车，或先做 MRT 沿线 Showroom 预约。</li>
+              </ul>
+              <a href="#book" class="btn btn-secondary track-btn" data-select-status="parttime" data-i18n="pt_btn">
+                预约了解 Part-Time 模式 →
+              </a>
+            </div>
+          </article>
+
+          <!-- Full-Time Track Card -->
+          <article class="track-card track-featured reveal" style="--delay: 0.14s">
+            <div class="track-photo-wrap">
+              <img
+                src="images/fulltime-showroom.jpg"
+                alt="Young Malaysian property consultant presenting a KL condominium scale model in a modern showroom"
+                loading="lazy"
+                class="track-photo"
+              />
+              <span class="photo-badge badge-blue" data-i18n="ft_tag">应届毕业生 / 准毕业生</span>
+              <span class="photo-type">FULL-TIME</span>
+            </div>
+
+            <div class="track-body">
+              <h3 data-i18n="ft_title">应届生全职 · Junior Property Consultant</h3>
+              <p class="track-desc" data-i18n="ft_desc">
+                适合不想拿 RM2,500–3,000 死薪水、愿意用 6–12 个月把销售与个人品牌跑通的毕业生。
+              </p>
+              <ul class="track-list">
+                <li data-i18n="ft_l1"><strong>系统化新人训练营</strong>：从 KL 区域数据、银行贷款、项目讲解到成交话术全套教学。</li>
+                <li data-i18n="ft_l2"><strong>双线精准获客</strong>：依托 Hauzpedia 营销思维，手把手教你拿高意向买家，不靠盲打。</li>
+                <li data-i18n="ft_l3"><strong>实战带看陪跑</strong>：前几场客户面谈与 Showroom 讲解由 Leader 陪同协助成交。</li>
+                <li data-i18n="ft_l4"><strong>无上限职业天花板</strong>：高比例佣金 + 透明团队晋升路径，付出直接变成实力和收入。</li>
+              </ul>
+              <a href="#book" class="btn btn-primary track-btn" data-select-status="fulltime" data-i18n="ft_btn">
+                预约了解 Full-Time 模式 →
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Radical Honesty Section -->
+    <section id="honest" class="section section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="honest_label">先说丑话，节约彼此时间</span>
+          <h2 data-i18n="honest_title">我们认真挑伙伴，不随便拉人头</h2>
+          <p data-i18n="honest_sub">
+            房产行业回报高，但绝对不是“躺着赚钱”。见面之前，先对照看看这行最真实的一面。
+          </p>
+        </div>
+
+        <div class="honest-grid">
+          <div class="honest-box box-yes reveal" style="--delay: 0.05s">
+            <h3 data-i18n="yes_title">如果你是这样的人，非常欢迎聊一聊</h3>
+            <ul>
+              <li data-i18n="yes_1">不满足于死薪水，愿意为结果负责、追求看得见的成长回报。</li>
+              <li data-i18n="yes_2">虽然没经验（甚至有点内向），但执行力强、肯按方法一步步去做。</li>
+              <li data-i18n="yes_3">对小红书/短视频/房产营销感兴趣，或愿意帮客户解决买房租房问题。</li>
+              <li data-i18n="yes_4">人在 KL / 雪隆区，愿意约出来面对面聊 20 分钟互相了解。</li>
+            </ul>
+          </div>
+
+          <div class="honest-box box-no reveal" style="--delay: 0.14s">
+            <h3 data-i18n="no_title">如果你期待这些，这行可能不适合你</h3>
+            <ul>
+              <li data-i18n="no_1">只想找一份准点打卡、不看业绩、稳拿固定月薪的文职工作。</li>
+              <li data-i18n="no_2">只想盖实习章交大学报告（我们不是 Internship 岗位）。</li>
+              <li data-i18n="no_3">不愿意花时间学习产品知识，或者发两条帖没客户就想放弃。</li>
+              <li data-i18n="no_4">完全抗拒与陌生人沟通、抗拒线下见面交流。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Process + Coffee Chat Visual Story -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="proc_label">轻松 3 步</span>
+          <h2 data-i18n="proc_title">从看到网页到 KL 线下见面，只需不到 1 分钟</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal" style="--delay: 0.04s">
+            <div class="step-num">01</div>
+            <h3 data-i18n="s1_t">填 30 秒极简预约表</h3>
+            <p data-i18n="s1_d">不需要先准备厚厚的 Resume，选一下你的大学、KL 方便区域和时段即可。</p>
+          </div>
+
+          <div class="step-card reveal" style="--delay: 0.12s">
+            <div class="step-num">02</div>
+            <h3 data-i18n="s2_t">WhatsApp 敲定时间地点</h3>
+            <p data-i18n="s2_d">提交后直接跳转 WhatsApp 确认 20 分钟见面时段；一个人紧张可以带 1 位朋友同行。</p>
+          </div>
+
+          <div class="step-card reveal" style="--delay: 0.2s">
+            <div class="step-num">03</div>
+            <h3 data-i18n="s3_t">KL 线下 Coffee Chat</h3>
+            <p data-i18n="s3_d">面对面拆解新手怎么起步、真实收入模型与日常工作，双方觉得合拍再决定是否加入。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Spotlight Section (Hauzpedia Deep Navy Gradient + Coffee Chat Photo) -->
+    <section id="book" class="section section-book">
+      <div class="book-glow" aria-hidden="true"></div>
+      <div class="container book-grid">
+        <div class="book-info reveal">
+          <span class="section-label label-light" data-i18n="book_label">一杯咖啡 · 了解从零开始</span>
+          <h2 data-i18n="book_title">约一场 20 分钟的<br />KL 线下 Coffee Chat</h2>
+          <p class="book-lead" data-i18n="book_lead">
+            不用担心零经验，直接来喝杯咖啡，看看我们的「轮椅式」Sales System 到底怎么带新人起步。咖啡我请，合不合适完全由你决定。
+          </p>
+
+          <!-- Real Coffee Chat Photo Card -->
+          <div class="coffee-photo-card">
+            <img
+              src="images/coffee-chat-kl.jpg"
+              alt="Relaxed career coffee chat at a modern KL café with two university students"
+              loading="lazy"
+            />
+            <div class="coffee-photo-caption">
+              <span class="caption-dot"></span>
+              <span data-i18n="coffee_caption">轻松无压力的 20 分钟咖啡面谈 · 欢迎带 1 位同学一起来！</span>
+            </div>
+          </div>
+
+          <div class="book-perks">
+            <div class="perk">
+              <strong data-i18n="perk1_t">不需要先交正式简历</strong>
+              <span data-i18n="perk1_d">我们更看重你的沟通态度与执行意愿。</span>
+            </div>
+            <div class="perk">
+              <strong data-i18n="perk3_t">地点公开透明</strong>
+              <span id="officeLocationDisplay">Kuala Lumpur</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="book-card reveal" style="--delay: 0.12s">
+          <form id="bookingForm" novalidate>
+            <div class="form-group">
+              <label for="candidateName" data-i18n="f_name_label">你的称呼 Name *</label>
+              <input
+                type="text"
+                id="candidateName"
+                name="name"
+                required
+                data-i18n-placeholder="f_name_ph"
+                placeholder="例如：Jason / 小敏"
+              />
+            </div>
+
+            <div class="form-group">
+              <label data-i18n="f_status_label">你目前的状态 *（非实习）</label>
+              <div class="chip-group" data-radio-group="status">
+                <button type="button" class="chip active" data-value="parttime" data-i18n="f_st_pt">
+                  在读大学生 (Part-Time)
+                </button>
+                <button type="button" class="chip" data-value="fulltime" data-i18n="f_st_ft">
+                  应届毕业生 (Full-Time)
+                </button>
+                <button type="button" class="chip" data-value="finalyear" data-i18n="f_st_fy">
+                  准毕业生 (先兼职后全职)
+                </button>
+              </div>
+              <input type="hidden" id="statusInput" name="status" value="parttime" />
+            </div>
+
+            <div class="form-group">
+              <label for="universityInput" data-i18n="f_uni_label">学校 University / College *</label>
+              <div class="chip-group chip-group-sm" id="uniQuickChips">
+                <button type="button" class="chip-sm" data-uni="TAR UMT">TAR UMT</button>
+                <button type="button" class="chip-sm" data-uni="UTAR Sg Long">UTAR Sg Long</button>
+                <button type="button" class="chip-sm" data-uni="Sunway">Sunway</button>
+                <button type="button" class="chip-sm" data-uni="Taylor's">Taylor's</button>
+                <button type="button" class="chip-sm" data-uni="APU">APU</button>
+                <button type="button" class="chip-sm" data-uni="UCSI">UCSI</button>
+                <button type="button" class="chip-sm" data-uni="UM">UM</button>
+              </div>
+              <input
+                type="text"
+                id="universityInput"
+                name="university"
+                required
+                data-i18n-placeholder="f_uni_ph"
+                placeholder="点击上方学校，或直接输入你的学校"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="areaSelect" data-i18n="f_area_label">方便的 KL 见面区域 *</label>
+              <select id="areaSelect" name="area" required></select>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="timeSelect" data-i18n="f_time_label">方便见面的时段 *</label>
+                <select id="timeSelect" name="timeSlot" required>
+                  <option value="weekday_pm" data-i18n="f_t_wdpm">平日下午 (2pm - 6pm)</option>
+                  <option value="weekday_eve" data-i18n="f_t_wdeve">平日傍晚 (6pm - 8pm)</option>
+                  <option value="weekend_pm" data-i18n="f_t_wepm">周末下午 (1pm - 6pm)</option>
+                  <option value="flexible" data-i18n="f_t_flex">时间弹性，WhatsApp 约</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="companionSelect" data-i18n="f_comp_label">同行人数</label>
+                <select id="companionSelect" name="companion">
+                  <option value="solo" data-i18n="f_c_solo">我自己一个人来</option>
+                  <option value="friend" data-i18n="f_c_friend">带 1 位朋友一起来</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="noteInput" data-i18n="f_note_label">最想了解的问题（选填）</label>
+              <input
+                type="text"
+                id="noteInput"
+                name="note"
+                data-i18n-placeholder="f_note_ph"
+                placeholder="例如：没车能做吗 / 周末怎么排时间"
+              />
+            </div>
+
+            <p id="formError" class="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg" data-i18n="f_submit">
+              打开 WhatsApp 确认面谈时间 →
+            </button>
+
+            <div id="calendarFallback" class="calendar-alt" hidden>
+              <span data-i18n="f_or">或者</span>
+              <a id="calendarLink" href="#" target="_blank" rel="noopener noreferrer" data-i18n="f_cal_btn">
+                直接在线挑日历时间
+              </a>
+            </div>
+
+            <div class="form-footer-actions">
+              <button type="button" id="copyMsgBtn" class="text-btn" data-i18n="f_copy">
+                无法跳转？复制预约内容手动发送
+              </button>
+              <span id="copyFeedback" class="copy-feedback" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container faq-container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="faq_label">先打消你的顾虑</span>
+          <h2 data-i18n="faq_title">KL 大学生最常问的 6 个问题</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" style="--delay: 0.03s" open>
+            <summary data-i18n="q1">1. 我完全没有房产或销售经验，甚至有点内向，能做吗？</summary>
+            <p data-i18n="a1">
+              完全可以。我们团队很多表现不错的新人一开始也是零经验、甚至偏内向。现代做房产不是靠街头死缠烂打，而是靠线上内容吸引精准客户 + 专业解答问题。我们会从 0 到 1 教你话术、项目知识和线上获客，前几场带看也有人陪跑。
+            </p>
+          </details>
+
+          <details class="faq-item reveal" style="--delay: 0.06s">
+            <summary data-i18n="q2">2. 我还在读大学，会不会影响上课、Assignment 和考试？</summary>
+            <p data-i18n="a2">
+              不会。Part-Time 模式是专门围绕学生课表设计的：平日课余花 1–2 小时回复线上咨询和发内容，周末安排带看或跟进；遇到 Final Exam 考试周提前说一声就可以专心备考。
+            </p>
+          </details>
+
+          <details class="faq-item reveal" style="--delay: 0.09s">
+            <summary data-i18n="q3">3. 加入需要交入门费、押金，或者强制买课程吗？</summary>
+            <p data-i18n="a3">
+              不需要交任何所谓“入门费”或强制买高价课程。我们提供免费的内部新人培训与带教；所有关于正规房产注册（REN）或自选广告推广的规则，都会在线下面谈时 100% 透明说明。
+            </p>
+          </details>
+
+          <details class="faq-item reveal" style="--delay: 0.12s">
+            <summary data-i18n="q4">4. 我在 KL 没有自己的车，可以做吗？</summary>
+            <p data-i18n="a4">
+              可以起步。初期很多工作可以通过线上获客、约客户到 MRT/LRT 附近的 Showroom 见面，或者在带看时与 Senior 拼车配合。等你开单赚到钱，再考虑买车也不迟。
+            </p>
+          </details>
+
+          <details class="faq-item reveal" style="--delay: 0.15s">
+            <summary data-i18n="q5">5. 收入是怎么算的？有没有固定底薪？</summary>
+            <p data-i18n="a5">
+              房产顾问主要是高比例业绩提成制（Commission-based），属于多劳多得、上不封顶的模式，并不是固定底薪文职。具体的新项目/二手房/租房佣金比例和回款周期，我们会在 20 分钟线下 Coffee Chat 里拿真实数据算给你看。
+            </p>
+          </details>
+
+          <details class="faq-item reveal" style="--delay: 0.18s">
+            <summary data-i18n="q6">6. 为什么一定要约出来面对面聊，不能纯线上聊完直接加入吗？</summary>
+            <p data-i18n="a6">
+              因为我们是 1 对 1 带教，时间精力有限，我们很认真挑选愿意一起成长的伙伴；同时对你来说，线下见个面看看带你的 Leader 真人靠不靠谱、团队氛围合不合拍，也比网上聊一百句更安心。欢迎带一个同学一起来！
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Hauzpedia Signature Dark Footer (#151a21) -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="hp-wordmark hp-wordmark-dark">
+          <span class="hp-tile">hauz</span><span class="hp-tail">pedia</span>
+        </div>
+        <p class="footer-note" data-i18n="footer_note">
+          recruit.hauzpedia.my · 吉隆坡大学生兼职 & 应届生全职招募
+        </p>
+      </div>
+      <div class="footer-links" id="socialLinks">
+        <a id="mainSiteLink" href="https://hauzpedia.my" target="_blank" rel="noopener noreferrer" data-i18n="footer_main">
+          访问 hauzpedia.my 主站 ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom CTA -->
+  <div class="mobile-sticky-bar">
+    <a href="#book" class="btn btn-primary btn-block" data-i18n="mobile_cta">
+      预约 20 分钟 KL 线下 Coffee Chat
+    </a>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
